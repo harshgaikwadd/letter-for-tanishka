@@ -647,3 +647,30 @@ body {
     transform: scale(0.72);
   }
 }
+
+/* Fix iOS bleed-through when flipped */
+.letter-front {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0.2s ease 0.35s, visibility 0s 0.35s;
+}
+
+.letter-back {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s ease 0.35s, visibility 0s 0.35s;
+}
+
+.letter-card.is-flipped .letter-front {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.letter-card.is-flipped .letter-back {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
