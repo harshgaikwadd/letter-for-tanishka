@@ -1,8 +1,5 @@
 const envelope = document.getElementById("envelope");
 const letterWrapper = document.getElementById("letterWrapper");
-const letterCard = document.getElementById("letterCard");
-const nextBtn = document.getElementById("nextBtn");
-const prevBtn = document.getElementById("prevBtn");
 const hint = document.getElementById("hint");
 
 // Floating hearts background
@@ -28,7 +25,6 @@ function spawnHeart() {
   setTimeout(() => heart.remove(), duration * 1000);
 }
 
-// Start with a few hearts immediately, then keep floating smoothly
 for (let i = 0; i < 10; i++) {
   setTimeout(spawnHeart, i * 350);
 }
@@ -63,27 +59,6 @@ function openLetter() {
     envelope.classList.add("is-unfolded");
   }, 650);
 }
-
-function flipLetter(button, toBack) {
-  button.classList.add("is-clicked");
-  setTimeout(() => button.classList.remove("is-clicked"), 150);
-
-  if (toBack) {
-    letterCard.classList.add("is-flipped");
-  } else {
-    letterCard.classList.remove("is-flipped");
-  }
-}
-
-nextBtn.addEventListener("click", (e) => {
-  e.stopPropagation();
-  flipLetter(nextBtn, true);
-});
-
-prevBtn.addEventListener("click", (e) => {
-  e.stopPropagation();
-  flipLetter(prevBtn, false);
-});
 
 // Gift Box -> Colorful Rose Bouquet Modal
 const giftBtn = document.getElementById("giftBtn");
