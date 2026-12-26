@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Letter For Tanishka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Hearts Background -->
+  <div class="hearts-bg" id="heartsBg" aria-hidden="true"></div>
+
+  <main class="scene">
+    <p class="hint" id="hint">Tap the envelope to open it</p>
+
+    <div class="envelope-stage" id="envelopeStage">
+      <div class="envelope" id="envelope" role="button" aria-label="Open envelope">
+        <div class="env-back"></div>
+
+        <!-- Letter tucked inside the envelope -->
+        <div class="letter-wrapper" id="letterWrapper">
+          <div class="letter-card" id="letterCard">
+            <!-- FRONT SIDE (Page 1 - Full Letter) -->
+            <div class="letter-face letter-front">
+              <div class="fold-cover" id="foldCover">
+                <div class="fold-cover-front">
+                  <span class="seal-mini"></span>
+                </div>
+                <div class="fold-cover-back"></div>
+              </div>
+
+              <div class="page-scroll">
+                <div class="letter-content" id="pageFront">Dear Tanishka ❤️✨,
+
+First of all baby thank you so much tu majhya life made aalis aani majha haa varsh tu itka special banavlas kharach thank you so much 🥺💖. Thank you tu majhya var trust thevlas, thank you tu majhya var itka Jeeva paar prem kelas, thank you tu Majhi itki kaalji ghetlis, thank you tu mala itka japlas aani mala ek changla manus banavlas, aani thank you tu mala parat prem karayla shikavlas 🥹🤍🌷.
+
+Aani sorry tya saglya bad times sathi jya time la mi tula har time hurt kela tula tokla aani tujha nai aikla tya saglya goshtin sathi mala maaf kar 😔🙏, i know majhya sorry bolya ni ti sagli goshti nit nai honar pan mi tula ek nakki bolu shakto ki hya yenarya varshi tula mi tasa kadhich parat hurt nai karnar aani tula kahi vait bolaycha chance ch nai denar, Once again im truly sorry my dear 🤍🥺.
+
+Lastly mala ekach sangaychay ki baby majha tujhya var aadhi pan khup prem hota aata hi tevdhach aahe aani hya yenarya varshil tasach rahnar aahe majha prem tujhya varun kadhich kami nai honar aani ha varshi mala tujhya sobat ek navi survat karaychiye aani tula kayam tasach saath deyichiye 💋❤️‍🔥✨.
+
+I hope haa varsha tujhya sathi khup changla java aani tujhay sagle iccha puri hou aani mi hamesha tujhay health and wealth sathi pray karat rahin aani tujhi ayushya bhar saath deyin marna paryant 🧿🫶♾️❤️.
+
+Baby i love you sooooooooooooooooooooooooooooo muchhhh !!!! 💕💖💗💓💞💘💝
+
+                                              ~From Harsh 😘💋</div>
+              </div>
+
+              <div class="page-footer">
+                <span class="page-number">Page 1 / 2</span>
+                <button class="nav-btn" id="nextBtn" type="button" aria-label="Next page">
+                  <span>Next Page</span>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- BACK SIDE (Page 2) -->
+            <div class="letter-face letter-back">
+              <div class="page-scroll">
+                <div class="letter-content" id="pageBack">P.S. ❤️💖
+
+Just in case you needed to hear it one more time—every single word on the front is true, and I'm still choosing you every day 🥺🫶✨.
+
+                                              ~Forever yours, Harsh 😘💋</div>
+              </div>
+
+              <div class="page-footer">
+                <button class="nav-btn prev" id="prevBtn" type="button" aria-label="Previous page">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 12H5"></path>
+                    <path d="m12 19-7-7 7-7"></path>
+                  </svg>
+                  <span>Previous</span>
+                </button>
+                <span class="page-number">Page 2 / 2</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="env-front-left"></div>
+        <div class="env-front-right"></div>
+        <div class="env-front-bottom"></div>
+        <div class="env-flap"></div>
+
+        <!-- Red heart seal -->
+        <div class="heart-seal" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="#ff474d">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cute Gift Box Button on the Side -->
+    <button class="gift-box-btn" id="giftBtn" type="button" aria-label="Open gift box">
+      <div class="gift-lid">
+        <div class="gift-bow">
+          <span></span><span></span>
+        </div>
+      </div>
+      <div class="gift-body">
+        <div class="gift-ribbon-v"></div>
+      </div>
+      <span class="gift-label">Tap me 🎁</span>
+    </button>
+  </main>
+
+  <!-- Bouquet of Colorful Roses Modal -->
+  <div class="bouquet-modal" id="bouquetModal" aria-hidden="true">
+    <div class="bouquet-card" role="dialog" aria-labelledby="bouquetTitle">
+      <button class="close-bouquet" id="closeBouquet" type="button" aria-label="Close bouquet">&times;</button>
+
+      <!-- Big Multi-Color Rose Bouquet SVG -->
+      <div class="bouquet-art">
+        <svg viewBox="0 0 300 320" width="240" height="256" xmlns="http://www.w3.org/2000/svg">
+          <!-- Wrapping paper back -->
+          <path d="M75 140 L225 140 L175 290 L125 290 Z" fill="#f9d5e2" stroke="#e4a9be" stroke-width="2"/>
+          <!-- Stems & leaves -->
+          <g stroke="#3d7a47" stroke-width="5" stroke-linecap="round">
+            <line x1="150" y1="275" x2="150" y2="110"/>
+            <line x1="150" y1="275" x2="105" y2="125"/>
+            <line x1="150" y1="275" x2="195" y2="125"/>
+            <line x1="150" y1="275" x2="80" y2="165"/>
+            <line x1="150" y1="275" x2="220" y2="165"/>
+            <line x1="150" y1="275" x2="120" y2="165"/>
+            <line x1="150" y1="275" x2="180" y2="165"/>
+          </g>
+          <g fill="#4e9a59">
+            <ellipse cx="95" cy="145" rx="18" ry="9" transform="rotate(-35 95 145)"/>
+            <ellipse cx="205" cy="145" rx="18" ry="9" transform="rotate(35 205 145)"/>
+            <ellipse cx="135" cy="150" rx="16" ry="8" transform="rotate(-25 135 150)"/>
+            <ellipse cx="165" cy="150" rx="16" ry="8" transform="rotate(25 165 150)"/>
+            <ellipse cx="75" cy="180" rx="16" ry="8" transform="rotate(-40 75 180)"/>
+            <ellipse cx="225" cy="180" rx="16" ry="8" transform="rotate(40 225 180)"/>
+          </g>
+
+          <!-- Reusable Rose Definition -->
+          <defs>
+            <g id="rose">
+              <circle cx="0" cy="0" r="24" fill="currentColor" opacity="0.92"/>
+              <path d="M-16,-6 C-12,-20 12,-20 16,-6 C20,8 8,20 -4,18 C-16,16 -20,2 -12,-8" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M-9,-3 C-6,-11 6,-11 9,-3 C11,4 5,11 -2,9 C-8,8 -10,1 -5,-4" fill="none" stroke="rgba(0,0,0,0.18)" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="0" cy="0" r="4.5" fill="rgba(255,255,255,0.35)"/>
+            </g>
+          </defs>
+
+          <!-- Colorful Roses Bouquet -->
+          <!-- Red center top -->
+          <g transform="translate(150, 92) scale(1.12)" color="#e63946"><use href="#rose"/></g>
+          <!-- Pink left -->
+          <g transform="translate(106, 118) scale(1.05)" color="#ff758f"><use href="#rose"/></g>
+          <!-- Yellow right -->
+          <g transform="translate(194, 118) scale(1.05)" color="#ffd166"><use href="#rose"/></g>
+          <!-- Lavender far left -->
+          <g transform="translate(82, 160) scale(0.98)" color="#b388eb"><use href="#rose"/></g>
+          <!-- White/Cream far right -->
+          <g transform="translate(218, 160) scale(0.98)" color="#fff1e6"><use href="#rose"/></g>
+          <!-- Peach center left -->
+          <g transform="translate(124, 156) scale(1.06)" color="#ff9f68"><use href="#rose"/></g>
+          <!-- Deep Red center right -->
+          <g transform="translate(176, 156) scale(1.06)" color="#d62839"><use href="#rose"/></g>
+          <!-- Hot Pink middle front -->
+          <g transform="translate(150, 134) scale(1.1)" color="#ff4d6d"><use href="#rose"/></g>
+          <!-- Soft Yellow front -->
+          <g transform="translate(150, 182) scale(1.0)" color="#ffe066"><use href="#rose"/></g>
+
+          <!-- Wrapping paper front cone -->
+          <path d="M88 186 L150 222 L212 186 L176 296 L124 296 Z" fill="#fff5f8" stroke="#e4a9be" stroke-width="2"/>
+          <path d="M88 186 L150 222 L124 296 Z" fill="#fbe2eb" opacity="0.7"/>
+          <!-- Ribbon bow -->
+          <path d="M126 248 Q150 260 174 248" fill="none" stroke="#d95d74" stroke-width="6" stroke-linecap="round"/>
+          <path d="M150 253 C130 240 120 264 148 258" fill="#ff4d6d"/>
+          <path d="M150 253 C170 240 180 264 152 258" fill="#ff4d6d"/>
+          <circle cx="150" cy="254" r="5" fill="#d92b4c"/>
+          <path d="M148 258 L138 282 M152 258 L162 282" stroke="#d95d74" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <h2 class="bouquet-message" id="bouquetTitle">for my precious little laadu &lt;3</h2>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
